@@ -1,0 +1,12 @@
+pytest
+pytest-cov
+requests
+fastapi
+uvicorn
+httpx
+
+
+🔹 fastapi → para rodar a API da pizzaria
+🔹 uvicorn → servidor ASGI (rodar o FastAPI em localhost)
+
+httpx   # dependência usada internamente pelo TestClient do FastAPI

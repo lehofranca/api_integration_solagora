@@ -1,3 +1,10 @@
+# 🌦️ API Integration - Weather & Pizzaria Examples
+
+Projeto simples para demonstrar integração com APIs externas e uso de **mocks** em testes unitários.
+
+---
+
+## 📂 Estrutura do Projeto
 
 - `src/` → código principal  
 - `tests/` → testes unitários e de integração simulando a API  
@@ -19,15 +26,15 @@ O arquivo `weather_app.py` contém a função `get_weather(city: str)` que:
 - **Teste de sucesso**: simula resposta 200 da API com dados de clima  
 - **Teste de falha**: simula erro 500 e verifica se a exceção é levantada corretamente  
 
-**Mocking** com `unittest.mock` evita chamadas reais à API, garantindo testes rápidos e isolados.
+📘 Veja a [documentação detalhada sobre Mocking](./MOCKING_GUIDE.md).
 
 ---
 
 ## 🛠️ Como rodar os testes
 
-1. Instale as dependencias:
-
+1. Instale as dependências:
 ```bash
+pip install -r requirements.txt
 pip install pytest pytest-cov
 
 
@@ -36,10 +43,12 @@ pip install pytest pytest-cov
 pytest -v tests/
 
 3. Verifique cobertura de testes:
-
 pytest --cov=src tests/
 
-Exemplo de uso:
+
+
+
+▶️ Exemplo de uso:
 
 from src.weather_app import get_weather
 
